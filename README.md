@@ -1,3 +1,11 @@
+# Ensemble Learning Projects
+
+Two CentraleSupélec projects: predicting Airbnb prices in New York City with ensemble methods, and implementing decision trees from scratch in Python.
+
+**Stack:** Python, scikit-learn, Jupyter
+
+---
+
 # Predicting Airbnb Prices in New York City using Ensemble Machine Learning
 
 Link to project : [AirBNB](https://github.com/Pallav2207/Ensemble_learning_CS/tree/main/AirBnb)
